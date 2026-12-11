@@ -38,7 +38,7 @@ pipeline {
                 echo 'Starting SonarQube analysis'
                 withSonarQubeEnv('SonarQube-Local') {
                     
-		bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:5.0.0.4389:sonar -Dsonar.projectKey=second-assessment'
+		bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:5.0.0.4389:sonar -Dsonar.projectKey=second-assessment -Dsonar.projectName=second-assessment'
 
                 }
             }
